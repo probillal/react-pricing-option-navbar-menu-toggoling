@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "plan": "Basic",
+    "price": "$10",
+    "duration": "month",
+    "features": [
+      "Access to 5 books",
+      "Basic support",
+      "Limited downloads",
+      "Standard reading quality",
+      "Access to free resources",
+      "Single device login",
+      "Community access",
+      "No offline reading"
+    ],
+    "isPopular": false
+  },
+  {
+    "id": 2,
+    "plan": "Standard",
+    "price": "$20",
+    "duration": "month",
+    "features": [
+      "Access to 20 books",
+      "Priority support",
+      "Unlimited downloads",
+      "HD reading quality",
+      "Offline reading available",
+      "Access to premium articles",
+      "Multi-device login (up to 3 devices)",
+      "Bookmark & notes feature",
+      "Weekly new content updates"
+    ],
+    "isPopular": true
+  },
+  {
+    "id": 3,
+    "plan": "Premium",
+    "price": "$35",
+    "duration": "month",
+    "features": [
+      "Unlimited books access",
+      "24/7 dedicated support",
+      "Unlimited downloads",
+      "Ultra HD reading experience",
+      "Full offline access",
+      "Early access to new releases",
+      "Exclusive premium content",
+      "Multi-device login (unlimited)",
+      "Advanced search & filters",
+      "Personalized recommendations",
+      "Audiobooks included",
+      "Ad-free experience"
+    ],
+    "isPopular": false
+  }
+]

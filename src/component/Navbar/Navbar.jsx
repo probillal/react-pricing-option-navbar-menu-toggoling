@@ -11,7 +11,9 @@ const navData = [
 
 const Navbar = () => {
   const [open, setOpen] = useState(false);
-  const links = navData.map((route) => <Link route={route}></Link>);
+  const links = navData.map((route) => (
+    <Link key={route.id} route={route}></Link>
+  ));
   return (
     <div className="flex justify-between mx-10 mt-6">
       <span className="flex" onClick={() => setOpen(!open)}>
